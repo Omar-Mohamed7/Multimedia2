@@ -1,0 +1,47 @@
+[
+  {
+    "report_id": "sample_001",
+    "image_path": "",
+    "report_text": "FINDINGS: The cardiac silhouette is mildly enlarged. The lungs are clear without focal consolidation, pleural effusion, or pneumothorax. The mediastinum is within normal limits. No acute osseous abnormality is identified.\n\nIMPRESSION: Mild cardiomegaly. Otherwise unremarkable chest radiograph.",
+    "question": "Is there evidence of cardiomegaly?",
+    "answer": "Yes, the cardiac silhouette is mildly enlarged, consistent with mild cardiomegaly.",
+    "source": "template",
+    "category": "cardiac"
+  },
+  {
+    "report_id": "sample_001",
+    "image_path": "",
+    "report_text": "FINDINGS: The cardiac silhouette is mildly enlarged. The lungs are clear without focal consolidation, pleural effusion, or pneumothorax. The mediastinum is within normal limits. No acute osseous abnormality is identified.\n\nIMPRESSION: Mild cardiomegaly. Otherwise unremarkable chest radiograph.",
+    "question": "Are the lungs clear?",
+    "answer": "Yes, the lungs are clear without focal consolidation, pleural effusion, or pneumothorax.",
+    "source": "template",
+    "category": "pulmonary"
+  },
+  {
+    "report_id": "sample_002",
+    "image_path": "",
+    "report_text": "FINDINGS: There is a right lower lobe consolidation consistent with pneumonia. Small right pleural effusion is present. The cardiac silhouette is normal in size. No pneumothorax.\n\nIMPRESSION: Right lower lobe pneumonia with associated small pleural effusion.",
+    "question": "Is there evidence of pneumonia or consolidation?",
+    "answer": "Yes, there is a right lower lobe consolidation consistent with pneumonia.",
+    "source": "template",
+    "category": "pulmonary"
+  },
+  {
+    "report_id": "sample_002",
+    "image_path": "",
+    "report_text": "FINDINGS: There is a right lower lobe consolidation consistent with pneumonia. Small right pleural effusion is present. The cardiac silhouette is normal in size. No pneumothorax.\n\nIMPRESSION: Right lower lobe pneumonia with associated small pleural effusion.",
+    "question": "Is there a pleural effusion?",
+    "answer": "Yes, there is a small right pleural effusion.",
+    "source": "template",
+    "category": "pleural"
+  },
+  {
+    "report_id": "sample_003",
+    "image_path": "",
+    "report_text": "FINDINGS: No focal airspace opacity. No pleural effusion or pneumothorax. The cardiac silhouette is normal in size. The mediastinum is within normal limits. Visualized osseous structures are intact.\n\nIMPRESSION: No acute cardiopulmonary process.",
+    "question": "Is this chest X-ray normal?",
+    "answer": "Yes, the X-ray shows no acute cardiopulmonary process. All structures appear within normal limits.",
+    "source": "template",
+    "category": "general"
+  }
+]

@@ -1,0 +1,39 @@
+# Core ML / Vision
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.40.0
+accelerate>=0.27.0
+bitsandbytes>=0.43.0          # 4-bit / 8-bit quantisation for large models
+sentencepiece>=0.2.0
+einops>=0.7.0
+timm>=0.9.0
+
+# ColPali dependencies
+colpali-engine>=0.3.0          # pip install colpali-engine
+pdf2image>=1.17.0
+Pillow>=10.0.0
+
+# Vector store & retrieval
+faiss-cpu>=1.7.4               # or faiss-gpu if CUDA available
+chromadb>=0.4.22
+sentence-transformers>=2.7.0
+
+# Gradio demo
+gradio>=4.25.0
+
+# Evaluation
+rouge-score>=0.1.2
+sacrebleu>=2.4.0
+bert-score>=0.3.13
+nltk>=3.8.0
+
+# Data handling
+pandas>=2.0.0
+numpy>=1.26.0
+datasets>=2.18.0               # HuggingFace datasets
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+rich>=13.0.0                   # Pretty terminal output
